@@ -101,6 +101,10 @@ KAIST, Daejeon (Korea), 11-22 Jan 2027
 
 
 ## 2026
+[NCTS high-energy theory and gravity workshop (https://phys.ncts.ntu.edu.tw/act/actnews/NSYSU-94785169/home/introduction)]
+NSYSU (Taiwan), 22-24 December 2026
+
+
 [String Data 2026](https://rakkyeongseong.github.io/stringdata2026/)  
 Ulsan National Institute of Science and Technology (UNIST), Ulsan (South Korea), 9 - 11 December 2026
 
